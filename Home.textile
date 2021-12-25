@@ -2,7 +2,8 @@ Welcome to the BloodMoonEvent wiki!
 
 
 Config for Loot
-`#Always put 'type:' and 'amount:' as the first things in the items
+
+<pre><code>#Always put 'type:' and 'amount:' as the first things in the items
 slimeballs:
   type: SLIME_BALL #The ID for the Minecraft Item must go here
   amount: 1 
@@ -71,4 +72,12 @@ bloodStaff:   #Blood Staff is a special Item that starts a Blood Moon if you don
     binding:
       enchType: BINDING
       level: 1
-  chanceForDrop: 1`
+  chanceForDrop: 1</code></pre>
+
+#Explanation
+
+This is the config for the list of items the plugin will go through and select at random when you kill a Blood Moon mob, 
+
+P.S: They will only be dropped if the mob is killed by a Player a to prevent farming of the plugin.  
+
+If you are looking for a tutorial on how to edit the loot config go to the readme page which will explain each section of the items individually and how to use them
