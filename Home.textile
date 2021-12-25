@@ -81,3 +81,14 @@ This is the config for the list of items the plugin will go through and select a
 P.S: They will only be dropped if the mob is killed by a Player a to prevent farming of the plugin.  
 
 If you are looking for a tutorial on how to edit the loot config go to the readme page which will explain each section of the items individually and how to use them
+
+the 'lore:' section you type what the lore on the item you want to make.
+
+the 'enchantments:' section is a subsection of the items which the plugin will go through to compile the enchantments for the item you add
+you must make a section with any name such as 'sharp:' as the name for it doesn't matter its just for organization of the following sections below it 'enchType: ' subsection to the enchantments section and put the Enchantment ID there. an then the 'level:' section is for how powerful the enchantment example for sharpness 5 you would put 5 there, you can use higher levels than are possible for vanilla if you so choose. 
+
+the 'display_name:' section is for what the item should be named and you can use essentials color codes for the name as well.
+
+the 'amount:' section is used for the amount of the item you want to drop
+
+the 'chanceForDrop:' section is used for the percent chance for the item to drop upon killing a Blood Moon Mob. This can be any number from 1-100 with decimals if you wish. 
