@@ -1,7 +1,7 @@
 Welcome to the BloodMoonEvent wiki!
 
 
-Config for Loot
+#Config for Loot
 
 <pre><code>#Always put 'type:' and 'amount:' as the first things in the items
 slimeballs:
